@@ -5,8 +5,9 @@
 _welcome to NGI_
 `hi hello every one`
 * my name is charan
-1. I am from andhra
+1. **I am from andhra**
 > how are you
 
 ***
 where are you from
+![](give me old gike image)
